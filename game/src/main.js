@@ -1,4 +1,5 @@
 // Lantern Tide — match flow: deal, call, eight tricks, score, repeat to 35.
+// The harbour rotates trump each hand so no single suit stays king for long.
 import { SUITS, mulberry32, shuffledDeck, sortHand, suitOf } from './deck.js';
 import { CALLS, HAND_SIZE, MATCH_TARGET, legalPlays, scoreHand, trickGlow, trickWinner } from './rules.js';
 import { keeperPlay } from './keeper.js';
