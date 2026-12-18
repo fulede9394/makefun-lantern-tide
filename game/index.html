@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Tide — a trick-taking card duel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="table" aria-label="Lantern Tide card table">
+  <header id="scorebar">
+    <div class="score you"><span class="who">YOU</span><strong id="score-you">0</strong><small id="tricks-you">tricks 0 · glow 0</small></div>
+    <div id="match-info">
+      <div id="game-title">LANTERN TIDE</div>
+      <div id="hand-info">First to 35 glow wins the match</div>
+    </div>
+    <div class="score rival"><span class="who">KEEPER</span><strong id="score-rival">0</strong><small id="tricks-rival">tricks 0 · glow 0</small></div>
+  </header>
+
+  <section id="rival-row" aria-label="The Keeper's hand"></section>
+
+  <section id="felt">
+    <div id="trump-badge" title="Trump suit beats every other suit"></div>
+    <div id="trick" aria-live="polite">
+      <div class="slot" id="slot-rival"></div>
+      <div id="versus">VS</div>
+      <div class="slot" id="slot-you"></div>
+    </div>
+    <div id="bid-panel" hidden>
+      <p id="bid-text">Call your tide: how many of the 8 tricks will you take?<br>
+      <small>Make the call for <b>+6 bonus glow</b>. Miss it and the Keeper takes the bonus instead.</small></p>
+      <div id="bid-buttons"></div>
+    </div>
+    <p id="message" aria-live="polite"></p>
+  </section>
+
+  <section id="your-row" aria-label="Your hand"></section>
+  <footer id="hint">Click a glowing card to play it · keys 1–8 also work · follow the led suit if you can</footer>
+
+  <div id="overlay">
+    <div id="overlay-card">
+      <div id="overlay-suits" aria-hidden="true"></div>
+      <h1 id="overlay-title">LANTERN TIDE</h1>
+      <p id="overlay-body"></p>
+      <button id="overlay-button" type="button">Light the lanterns</button>
+      <p id="overlay-foot">8 tricks a hand · trump beats all · A/K/Q/J/10 carry glow · first to 35</p>
+    </div>
+  </div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
