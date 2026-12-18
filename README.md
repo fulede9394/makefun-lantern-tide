@@ -5,7 +5,8 @@
 [![reward](https://make.fun/badge/best-card-game-20261218-0000/fulede9394/makefun-lantern-tide/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
 
 A trick-taking card duel against the harbour Keeper, built for the make.fun
-best-card-game bounty (`best-card-game-20261218-0000`).
+best-card-game bounty (`best-card-game-20261218-0000`). Every hand is a
+small wager: name your tricks before a card falls, then live with the call.
 
 ## How it plays
 
